@@ -1,0 +1,32 @@
+.header, .nav, .main, .sidebar, .advertice, .footer {
+    background-color: rgb(211, 142, 57);
+    border: 2px solid tomato;
+    border-radius: 5px;
+}
+
+.header{
+    grid-area: header;
+}
+.nav{
+    grid-area: nav;
+}
+.main{
+    grid-area: main;
+}
+.sidebar{
+    grid-area: sidebar;
+}
+.advertice{
+    grid-area: advertice;
+}
+.footer{
+    grid-area: footer;
+}
+.container {
+    display: grid;
+    grid-template-areas: 
+        "header header header header"
+        "nav    main   main   sidebar"
+        "nav    main   main   advertice"
+        "footer footer footer footer";
+}
